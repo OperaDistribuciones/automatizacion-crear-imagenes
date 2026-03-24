@@ -1,0 +1,9 @@
+README.md
+setup.py
+automatizacion_crear_imagenes.egg-info/PKG-INFO
+automatizacion_crear_imagenes.egg-info/SOURCES.txt
+automatizacion_crear_imagenes.egg-info/dependency_links.txt
+automatizacion_crear_imagenes.egg-info/requires.txt
+automatizacion_crear_imagenes.egg-info/top_level.txt
+tests/__init__.py
+tests/test_imagenes.py
